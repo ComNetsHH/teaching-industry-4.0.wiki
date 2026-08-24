@@ -1,4 +1,4 @@
-# MacOS:
+# MacOS
 
 1. Make sure you have Xcode Command Line Utilities installed:
 ```
