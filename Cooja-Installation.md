@@ -17,7 +17,7 @@ brew install openjdk@21
 
 4. Clone Contiki-NG
 ```
-cd ~ && git clone git@github.com:contiki-ng/contiki-ng.git
+cd ~ && git clone https://github.com/contiki-ng/contiki-ng.git
 cd contiki-ng
 git submodule update --init --recursive
 ```
